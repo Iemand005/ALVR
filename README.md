@@ -43,7 +43,7 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 -   SteamVR.
 -   A gaming PC or Laptop:
     -   See the OS compatibility table above.
-    -   NVIDIA GPU with NVENC support (GTX 10 series or newer), an AMD GPU with AMF VCE support, or an Intel GPU with VPL support (Tiger Lake Intel Gen12 Xe-LP iGPU, Arc or newer), with the latest drivers.
+    -   NVIDIA GPU with NVENC support, an AMD GPU with AMF VCE support, or an Intel GPU with VPL support, with the latest drivers. See specific models that support this below
     -   
 
 -   Network:
