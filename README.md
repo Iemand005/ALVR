@@ -46,7 +46,6 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 -   A gaming PC or Laptop:
     -   See the [OS compatibility table](#supported-operating-systems) above.
     -   NVIDIA GPU with NVENC support, an AMD GPU with AMF VCE support, or an Intel GPU with VPL support, with the latest drivers. See [specific models](#gpu-requirements) below.
-    -   
 
 -   Network:
     -   802.11ac 5 GHz Wi-Fi for the headset, and wired Ethernet for the PC is recommended.
