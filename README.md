@@ -51,6 +51,14 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
     -   802.11ac 5 GHz Wi-Fi for the headset, and wired Ethernet for the PC is recommended.
     -   The PC and the headset must be connected to the same router (or use a routed connection as described [here](https://github.com/alvr-org/ALVR/wiki/ALVR-v14-and-Above)).
 
+#### GPU Requirements
+
+|     Vendor     |                                    Minimum Required                                    |
+| :------------: | :---------------------------------------------------------------------------: |
+| NVIDIA  | :heavy_check_mark: ([store link](https://store.steampowered.com/app/3312710)) |
+| AMD |                                      :x:                                      |
+|     Intel      |   Tiger Lake Intel Gen12 Xe-LP iGPU, Arc or newer  |
+
 ## Installation
 
 Follow the [installation guide](https://github.com/alvr-org/ALVR/wiki/Installation-guide).
