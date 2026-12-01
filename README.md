@@ -53,11 +53,11 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 
 #### GPU Requirements
 
-|     Vendor     |                                    Minimum Required                                    |
-| :------------: | :---------------------------------------------------------------------------: |
-| NVIDIA  | :heavy_check_mark: ([store link](https://store.steampowered.com/app/3312710)) |
-| AMD |                                      :x:                                      |
-|     Intel      |   Tiger Lake Intel Gen12 Xe-LP iGPU, Arc or newer  |
+|  Vendor  |                       Minimum Required                       |
+| :------: | :----------------------------------------------------------: |
+|  NVIDIA  |  GTX 10 series or newer (Tested on GTX 1050 Mobile)          |
+|   AMD    |  Radeon HD 7000 Series or newer                              |
+|  Intel   |  Tiger Lake Intel Xe Graphics Gen12 Xe-LP iGPU, Arc or newer |
 
 ## Installation
 
