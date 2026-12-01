@@ -28,6 +28,8 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 \** Works on some smartphones, but has not been extensively tested.
 \*** Temporarily removed, last supported on version [20.14.1](https://github.com/alvr-org/ALVR/releases/tag/v20.14.1).
 
+#### Supported Operating systems
+
 |     PC OS      |                                    Support                                    |
 | :------------: | :---------------------------------------------------------------------------: |
 | Windows 10/11  | :heavy_check_mark: ([store link](https://store.steampowered.com/app/3312710)) |
@@ -42,8 +44,8 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 -   A supported standalone VR headset (see compatibility table above).
 -   SteamVR.
 -   A gaming PC or Laptop:
-    -   See the OS compatibility table above.
-    -   NVIDIA GPU with NVENC support, an AMD GPU with AMF VCE support, or an Intel GPU with VPL support, with the latest drivers. See specific models that support this below
+    -   See the [OS compatibility table](#supported-operating-systems) above.
+    -   NVIDIA GPU with NVENC support, an AMD GPU with AMF VCE support, or an Intel GPU with VPL support, with the latest drivers. See [specific models](#gpu-requirements) below.
     -   
 
 -   Network:
