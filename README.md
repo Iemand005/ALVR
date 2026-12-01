@@ -60,8 +60,9 @@ This is a fork of [ALVR](https://github.com/polygraphene/ALVR).
 |   AMD    |  Radeon HD 7000 Series or newer                              |
 |  Intel   |  Tiger Lake Intel Xe Graphics Gen12 Xe-LP iGPU, Arc or newer |
 
-On laptops with both an integrated GPU (Intel HD, AMD iGPU) and a dedicated GPU (NVIDIA GTX/RTX, AMD HD/R5/R7), make sure to assign the dedicated GPU (or "high performance graphics adapter") to ALVR and SteamVR for the best performance and compatibility.  
-(NVIDIA: Nvidia Control Panel → 3D Settings → Application Settings; AMD: similar method)
+> [!WARNING]
+> On laptops with both an integrated GPU (Intel HD, AMD iGPU) and a dedicated GPU (NVIDIA GTX/RTX, AMD HD/R5/R7), make sure to assign the dedicated GPU (or "high performance graphics adapter") to ALVR and SteamVR for the best performance and compatibility.  
+> (NVIDIA: Nvidia Control Panel → 3D Settings → Application Settings; AMD: similar method)
 
 ## Installation
 
